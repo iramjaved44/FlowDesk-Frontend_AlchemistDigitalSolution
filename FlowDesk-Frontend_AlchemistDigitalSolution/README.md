@@ -6,8 +6,8 @@ Built with **React 18**, **TypeScript**, **Vite** and **Tailwind CSS**. It is de
 
 | | |
 | :--- | :--- |
-| 🔗 **Live demo** | _Add your deployed Vercel / Netlify URL here_ |
-| 💻 **GitHub repository** | _Add your public repo URL here (`FlowDesk-Frontend_AlchemistDigitalSolution`)_ |
+| 🔗 **Live demo** | https://flowdesk-frontendalchemistdigitalso.vercel.app |
+| 💻 **GitHub repository** | https://github.com/iramjaved44/FlowDesk-Frontend_AlchemistDigitalSolution |
 
 ---
 
